@@ -89,7 +89,7 @@ Copyright 2020-2023 IDEMS International Community Interest Company.
 
 ## License
 
-Source code licensed under AGPL version 3 or later; see [COPYING]. Media licensed under CC-BY-SA-4.0; see [LICENSE].
+Source code licensed under AGPL version 3 or later; see [COPYING](COPYING). Media licensed under CC-BY-SA-4.0; see [LICENSE](LICENSE).
 
 
 [1]: docs/deployment.md
