@@ -83,6 +83,14 @@ To publish changes to the live site, see [deployment instructions][1].
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
 
+## Copyright
+
+Copyright 2020-2023 IDEMS International Community Interest Company.
+
+## License
+
+Source code licensed under AGPL version 3 or later; see [COPYING](COPYING). Media licensed under CC-BY-SA-4.0; see [LICENSE](LICENSE).
+
 
 [1]: docs/deployment.md
 [2]: https://angular.io/
